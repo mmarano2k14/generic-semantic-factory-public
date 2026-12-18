@@ -28,11 +28,11 @@ If confirmation is mandatory, a balance check alone can silently miss a rejected
 
 Check the company, the creator’s role and whether the equipment and maintenance kind already identify a plan. In the studied creation workflow, GSF compares the provider’s acknowledgement with the saved plan. It checks linked requests separately. A valid plan does not by itself prove that future requests appear on schedule.
 
-A later mission reopens the adopted creation rule and checks its conditions. The blind pilot rejects an incompatible role before opening a site for that control. A scheduler can reuse the first occurrence as input to a separately qualified generation rule. [See the creation witnesses and blind pilot](evidence.md#plan-creation).
+A later mission reopens the adopted creation rule and checks its conditions. In the separate blind test, the rule enforces the role restriction before provisioning a site for that control. A scheduler can reuse the first occurrence as input to a separately qualified generation rule. [Review the creation results and blind test](evidence.md#plan-creation).
 
 ## Industrial quality
 
-**Can an equipment inspection close with a failed line?** In the tested OCA equipment profile, the inspector records one passing criterion and one defect. The pending lines become success and failure respectively. The authorized owner closes the request. A separate reader checks the equipment link, both line states, the closing author and the time. The restricted role cannot perform the protected change.
+**Can an equipment inspection close with a failed line?** In the tested OCA equipment profile, the inspector records one passing criterion and one defect. The provider records success on the first line and failure on the second. The authorized owner closes the request. A separate reader checks the equipment link, both line states, the closing author and the time. The restricted role cannot perform the protected change.
 
 For a maintenance dashboard, keep the failed line visible even after closure. A closed request alone cannot establish that the equipment passed or that corrective action occurred. [Check the native inspection scope](evidence.md#equipment-inspection).
 
@@ -46,7 +46,7 @@ For incoming goods, ask when the system can restrict stock. The product manuals 
 | IFS Cloud | Control plan revisions, work centers, acceptance sampling and control charts | Which plan revision governs this operation? |
 | ERPNext | Inspection prerequisites for receipts or deliveries and configurable stop or warning behavior | Can the user submit the transaction? |
 
-Use these [documentary findings](evidence.md#quality-manuals) to choose separate tests for submission and quarantine. Neither follows from the equipment trial.
+Use these [documentary findings](evidence.md#quality-manuals) to choose separate tests for submission and quarantine. These checks address goods receipts, a separate process from equipment inspection.
 
 ---
 

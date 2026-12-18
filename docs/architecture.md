@@ -16,21 +16,32 @@ Studio is a React and TypeScript application built with Next.js. It uses a Pytho
 | Workers to native sites | Authorized synthetic operations | Isolated Docker environments, role checks and independent readback |
 | Evidence to consumers | Findings, conditions and exceptions | Project scope and applicability checks |
 
-Architects use comparisons to select a provider. Integration teams use verified effects to define acceptance tests. Studio displays historical records originating in VERIDYRA. The captured settings show its importer disabled. A historical record grants no authority to publish or change another system.
+Architects compare provider behavior to select an implementation. Integration teams turn verified effects into acceptance tests. Studio preserves the origin of historical records from VERIDYRA. Publishing findings and changing a provider’s data each require explicit permission.
 
-## What does a Runtime receipt establish?
+## Choosing where to run a qualification
 
-Catalog research stays on local workers. For new qualifications of retained evidence, Standalone keeps the work in Factory. Choosing Deterministic AI Runtime (AI stands for artificial intelligence) requires a separate transfer confirmation and an authorized profile. Existing missions keep their original selection.
+Catalog research runs on local workers. For a new qualification using retained evidence, teams can keep execution within GSF using **Standalone** or select **Deterministic AI Runtime** for a governed transfer. Runtime requires an authorized execution profile and separate confirmation of the transfer. Each mission retains its execution mode.
 
-- **Admission** records acceptance of the request. A queue entry identifies work waiting for distribution.
-- **Distribution** records dispatch. A worker assignment and actual execution require their own observations.
-- **Execution** requires evidence that the intended steps ran with their dependencies.
-- **Completion** requires a terminal outcome and a readable result. GSF compares that result with the corresponding Standalone computation.
+GSF defines the business question, selects the evidence and checks the returned result. Runtime handles admission, dispatch and execution of the submitted steps according to their dependencies.
 
-A narrow qualification calculation has a completed Runtime readback matching Standalone. A separate offline replay verifies the retained sequence locally. For the broader transferred workflow, the available history supports admission and a dispatch indication. Worker placement and terminal output remain unverified for that run.
+## Reading execution receipts
 
-> [!NOTE]
-> A saved preference, an admitted request and a verified result answer three different questions. Inspect the receipt for the operation you intend to rely on.
+An execution receipt ties a request to a recorded outcome. An architect reviewing a result can trace four distinct events.
+
+| Event | Evidence to inspect | Decision it supports |
+| --- | --- | --- |
+| Admission | Acceptance of the submitted request and its queue record | Identify the accepted work |
+| Distribution | Dispatch record for the request | Trace the handoff to the execution service |
+| Execution | Worker and step records, including dependencies | Establish which steps ran |
+| Completion | Terminal status and the result read back by GSF | Compare the returned result with Standalone |
+
+## Demonstrated results
+
+- **Runtime result parity.** For an individual qualification calculation, GSF retrieved the completed Runtime result and verified an exact match with Standalone. The readback used zero model calls and zero public source reads.
+- **Local replay.** GSF verified all 14 stages of a retained workflow locally, using the stored evidence with zero model calls and zero public source reads.
+- **Governed transfer.** For the broader workflow, seven linked receipts trace the request through preparation, queueing and admission. A subsequent status check recorded a dispatch signal.
+
+For an integration decision that depends on the computed value, use the completion receipt and the result comparison. For an operational audit of the handoff, use the admission and distribution records.
 
 ---
 

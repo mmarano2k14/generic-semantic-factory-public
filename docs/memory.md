@@ -8,7 +8,7 @@ An adopted rule can evaluate a new input deterministically when its conditions m
 
 ## What happens when evidence is mixed?
 
-Qwen runs locally through Ollama on authorized research routes. It can classify a candidate or propose an interpretation tied to supplied evidence. The operator can also choose structured discovery. An unavailable local model triggers no automatic paid fallback.
+Qwen runs locally through Ollama on authorized research routes. It can classify a candidate or propose an interpretation tied to supplied evidence. The operator can also choose structured discovery. Paid review always requires its own authorization.
 
 In the deep review workflow, GSF rebuilds the evidence from retained sources and removes duplicate passages and unrelated boilerplate. A valid, measured local response, useful mixed evidence, explicit cloud permission and available budget are prerequisites for an OpenAI review. Both models see the same public material independently. Neither sees the other’s vote.
 
@@ -32,13 +32,13 @@ These are uses of memory. Several can draw on the same stored record.
 
 [![Check stored evidence against the new scope and reopen a conflicting or changed claim before reuse](../assets/figures/knowledge.png)](../assets/figures/knowledge.png)
 
-## Why a rejected hypothesis stays rejected
+## How counterexamples guide reuse
 
 Consolidation groups repeated evidence by identity while retaining its origins and business associations. A contradictory observation remains visible beside the claim. A prior refusal supplies a reason to stop and inspect changed evidence. An abstention cannot become a reusable positive decision.
 
 A stale context invalidates the match. Project permissions, release and environment also constrain access. In the [inspection reuse check](evidence.md#equipment-inspection), the authorized reader recovers the same evidence after restart and loses access after revocation. The history remains intact.
 
-Learning changes external knowledge without retraining model weights. To measure the contribution of memory, compare the same task, evidence baseline, model, limits and scoring procedure while varying only the permitted prior fact. Results from different campaigns cannot isolate that effect.
+GSF learns by updating external knowledge while keeping model weights fixed. A controlled comparison isolates the contribution of memory by varying only the permitted prior fact and holding the task, source material, model, limits and scoring method constant.
 
 ---
 

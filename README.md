@@ -12,8 +12,8 @@ When a warehouse sends a quantity, should the receiving system replace the balan
 
 | Question | Result within the study |
 | --- | --- |
-| Can we predict a stock count? | [Grocy](docs/evidence.md#stock-reuse) deterministic reuse gets **9 of 10 cases** entirely right, covering **45 of 50 fields** in the same historical study. |
-| Can we reuse a plan creation rule? | [Odoo Community Association (OCA) Maintenance](docs/evidence.md#plan-creation) confirms **6 of 6 creation fields on each of two fresh sites**. A separate blind pilot rejects an incompatible role. |
+| Can we predict a stock count? | In the [Grocy study](docs/evidence.md#stock-reuse), the reused rule matches **9 of 10 inventory cases** in full and **45 of 50 fields** across those same cases. |
+| Can we reuse a plan creation rule? | The [Odoo Community Association (OCA) Maintenance study](docs/evidence.md#plan-creation) confirms **6 of 6 creation fields on each of two fresh sites**. A separate blind test also confirms that the rule rejects an incompatible role. |
 | Can we compare inspection controls before connecting to a site? | [Industrial quality research](docs/evidence.md#quality-manuals) draws on **30 documents** across Dynamics 365, IFS Cloud and ERPNext. The findings distinguish sampling, inspection decisions and stock restrictions. |
 
 [![Studio shows screening decisions by outcome and origin for maintenance planning](assets/screenshots/screening.png)](assets/screenshots/screening.png)
@@ -30,7 +30,7 @@ A mission is a bounded investigation. GSF links a claim to the release it descri
 1. [Find a capability](docs/catalog.md) and [follow a source](docs/discovery.md) from a business question to a testable claim.
 2. [Inspect the agents](docs/agents.md) and [review memory and model choices](docs/memory.md) to see who made a decision and why.
 3. [Check qualification](docs/qualification.md) and [review costs and permissions](docs/governance.md) before relying on a result.
-4. [Walk through Studio](docs/studio.md) or [trace the deployment boundaries](docs/architecture.md).
+4. [Walk through Studio](docs/studio.md) or [trace execution and verify Runtime results](docs/architecture.md).
 
 <details>
 <summary>Why an unchanged stock balance matters</summary>
